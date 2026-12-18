@@ -106,7 +106,7 @@ In this activity, I learned how to integrate Bootstrap 5 into an existing HTML a
 
 Developer Information
 
-Developer: Juan Dela Cruz
+Developer: Katherine Galing
 Course: BS Information Technology
 Subject: Programming II
 Academic Year: 2026–2027
