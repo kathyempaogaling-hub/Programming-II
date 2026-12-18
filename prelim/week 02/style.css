@@ -1,0 +1,120 @@
+
+/* GENERAL STYLING */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #212529;
+    margin: 0;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #0d6efd, #084298);
+}
+
+.nav-link {
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #dbeafe !important;
+    text-decoration: underline;
+}
+
+/* STUDENT PROFILE */
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 5px solid #e8f0ff;
+}
+
+/* SUMMARY CARDS */
+
+.summary-card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.summary-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* SUBJECTS */
+
+.subject-item {
+    border-left: 4px solid #0d6efd;
+    transition: 0.3s ease;
+}
+
+.subject-item:hover {
+    background-color: #e7f1ff !important;
+    transform: translateX(3px);
+}
+
+/* SECTIONS */
+
+section {
+    scroll-margin-top: 20px;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+h2 {
+    letter-spacing: 0.3px;
+}
+
+/* TABLE */
+
+.table {
+    min-width: 600px;
+}
+
+.table th,
+.table td {
+    padding: 12px;
+}
+
+/* FOOTER */
+
+footer {
+    background: linear-gradient(135deg, #0d6efd, #084298);
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 576px) {
+
+    header h1 {
+        text-align: center;
+        font-size: 23px !important;
+    }
+
+    .profile-img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .card-body {
+        padding: 18px !important;
+    }
+
+    .table th,
+    .table td {
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+
+}
